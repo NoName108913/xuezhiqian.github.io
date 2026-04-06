@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>薛之谦 - 段子手歌手的音乐世界</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 粒子背景 -->
+    <div id="particles"></div>
+    
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="music-note">🎵</span>
+                <h1>薛之谦</h1>
+                <span class="joker">😂</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#music">音乐</a></li>
+                <li><a href="#jokes">段子</a></li>
+                <li><a href="#gallery">相册</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="glitch-text" data-text="薛之谦">薛之谦</div>
+            <h2 class="hero-subtitle">认真的歌手 | 不正经的段子手</h2>
+            <p class="hero-desc">"我写的每一首歌都很认真，说的每一个段子都不正经"</p>
+            <div class="hero-buttons">
+                <button class="btn-music" onclick="playMusic()">🎵 听音乐</button>
+                <button class="btn-joke" onclick="tellJoke()">😂 听段子</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>往下滑</span>
+            <div class="arrow-down">↓</div>
+        </div>
+    </section>
+
+    <!-- 关于区域 -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="icon">🎤</span>
+                认识薛之谦
+            </h2>
+            <div class="about-grid">
+                <div class="about-card flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="images/替换图.png" alt="薛之谦">
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>歌手薛之谦</h3>
+                            <p>用音乐治愈心灵</p>
+                            <p>代表作：《演员》《认真的雪》</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>双面人生</h3>
+                    <p>薛之谦，1983年7月17日出生于上海，中国内地流行乐男歌手、音乐制作人、影视演员。</p>
+                    <p>他是华语乐坛少有的"段子手歌手"，在舞台上深情演唱，在综艺节目中搞笑逗趣，完美演绎着音乐人的双面人生。</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="number">100+</span>
+                            <span class="label">原创歌曲</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="number">1000万+</span>
+                            <span class="label">微博粉丝</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="number">∞</span>
+                            <span class="label">经典段子</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 音乐区域 -->
+    <section id="music" class="music-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="icon">🎼</span>
+                代表作品
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="year">2015</div>
+                        <h3>《演员》</h3>
+                        <p>一首歌唱哭无数人，"该配合你演出的我演视而不见"</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="year">2013</div>
+                        <h3>《认真的雪》</h3>
+                        <p>"认真的雪，认真地下"，简单的歌词唱出深情</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="year">2016</div>
+                        <h3>《丑八怪》</h3>
+                        <p>"我选择爱你或是很爱你"，治愈系情歌</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="year">2017</div>
+                        <h3>《动物世界》</h3>
+                        <p>探讨人性的深度之作</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="year">2018</div>
+                        <h3>《怪咖》</h3>
+                        <p>"你就这样闯进我的世界"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 段子区域 -->
+    <section id="jokes" class="jokes-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="icon">😂</span>
+                经典段子时刻
+            </h2>
+            <div class="jokes-grid">
+                <div class="joke-card" onclick="showJoke(this, 0)">
+                    <div class="joke-icon">💬</div>
+                    <p class="joke-preview">点击查看段子</p>
+                </div>
+                <div class="joke-card" onclick="showJoke(this, 1)">
+                    <div class="joke-icon">🎭</div>
+                    <p class="joke-preview">点击查看段子</p>
+                </div>
+                <div class="joke-card" onclick="showJoke(this, 2)">
+                    <div class="joke-icon">😆</div>
+                    <p class="joke-preview">点击查看段子</p>
+                </div>
+                <div class="joke-card" onclick="showJoke(this, 3)">
+                    <div class="joke-icon">🤣</div>
+                    <p class="joke-preview">点击查看段子</p>
+                </div>
+                <div class="joke-card" onclick="showJoke(this, 4)">
+                    <div class="joke-icon">😝</div>
+                    <p class="joke-preview">点击查看段子</p>
+                </div>
+                <div class="joke-card" onclick="showJoke(this, 5)">
+                    <div class="joke-icon">🎪</div>
+                    <p class="joke-preview">点击查看段子</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 相册区域 -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="icon">📸</span>
+                精彩瞬间
+            </h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('images/替换图.png')">
+                    <div class="gallery-overlay">
+                        <p>认真的歌手</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('images/Kim 2026-04-06 233753.png')">
+                    <div class="gallery-overlay">
+                        <p>舞台魅力</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('images/Kim 2026-04-06 233818.png')">
+                    <div class="gallery-overlay">
+                        <p>音乐才子</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('images/Kim 2026-04-06 233847.png')">
+                    <div class="gallery-overlay">
+                        <p>型男风采</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('images/Kim 2026-04-06 233906.png')">
+                    <div class="gallery-overlay">
+                        <p>帅气时刻</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-quote">
+                    <h3>"认真做音乐，不正经讲段子"</h3>
+                    <p>—— 薛之谦</p>
+                </div>
+                <div class="footer-links">
+                    <h4>关注薛之谦</h4>
+                    <div class="social-icons">
+                        <span>微博</span>
+                        <span>抖音</span>
+                        <span>QQ音乐</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 薛之谦粉丝网站 | Made with ❤️ and 😂</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
